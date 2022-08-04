@@ -14,7 +14,7 @@ Juan Pablo Pajaro
 
 Jorge Suárez
 
-
+'''
 import warnings
 warnings.filterwarnings("ignore")
 
@@ -140,3 +140,4 @@ plt.figure(figsize = (10,5))
 sns.scatterplot( x= 'individualCount', y = 'verbatimElevation', hue = 'scientificName', data = merge_df, palette='crest')
 plt.title('Especímenes por Altura', fontdict={'fontsize':20})
 plt.xticks(rotation=90);
+'''
